@@ -2,7 +2,9 @@
 
 Fabric mod for Minecraft 26.4.1 that splits chunks into 16x16x16 cubes, backs horizontal and vertical world coordinates with arbitrary-precision integers, and adds a custom 3D lighting engine and world generator UI.
 
-> **Beta notice:** This mod changes chunk storage and coordinate handling. Test it on a new world, or back up existing worlds before loading them.
+> **Important notice (Beta & Vanilla Noise):**
+> - This mod changes chunk storage and coordinate handling — test on a new world, or back up existing worlds first.
+> - Extending coordinates to BigInteger touches deep parts of world generation and may unintentionally alter or break vanilla terrain noise in edge cases. Our goal is to stay as faithful to vanilla Minecraft as possible under BigInteger coordinates. If you spot any noticeable noise distortion or major difference from vanilla terrain, please open an issue right away so it can be investigated and fixed.
 
 ## Features
 
@@ -39,7 +41,9 @@ Licensed under **GNU AGPL-3.0-or-later**. See [LICENSE](LICENSE) for details.
 
 適用於 Minecraft 26.4.1 的 Fabric 模組：將區塊改為 16×16×16 立方體，水平與垂直座標全面支援任意精度大整數（BigInteger / BigDecimal），並內建自製 3D 光照引擎與世界生成設定介面。
 
-> **測試版提醒：** 本模組會改動區塊儲存格式與座標處理方式，請優先使用新世界測試，或務必先備份原有存檔。
+> **重要提醒（測試版與原版噪聲）：**
+> - 本模組會改動區塊儲存格式與座標系統，建議優先用新世界測試，或務必先備份原有存檔。
+> - 將座標擴展至 BigInteger 會牽動底層世界生成流程，部分情況下仍可能意外破壞或改變原版地形噪聲。本模組的初衷，是讓玩家盡可能原汁原味地體驗 BigInteger 座標下的 Minecraft；如果你發現任何明顯扭曲或大幅偏離原版噪聲的地方，請立即提交 Issue 回報，我們會優先排查修正。
 
 ## 主要功能
 
