@@ -3,24 +3,31 @@
 	"id": "cubic_bigint",
 	"version": "${version}",
 	"name": "Cubic BigInt",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "16x16x16 cubic chunks, BigInteger world coordinates, custom 3D lighting, and customizable world generation for Minecraft 26.4.1.",
 	"authors": [
-		"Me!"
+		"CloudAndX"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://modrinth.com/mod/cubic-bigint",
+		"sources": "https://github.com/CloudAndX/Cubic-BigInt",
+		"issues": "https://github.com/CloudAndX/Cubic-BigInt/issues"
 	},
-	"license": "AGPL-3.0",
+	"license": "AGPL-3.0-or-later",
 	"icon": "assets/cubic_bigint/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
 			"org.cloudandx.cubic_bigint.CubicBigInt"
+		],
+		"client": [
+			"org.cloudandx.cubic_bigint.client.CubicBigIntClient"
 		]
 	},
 	"mixins": [
-		"cubic_bigint.mixins.json"
+		"cubic_bigint.mixins.json",
+		"cubic_bigint.compat.sodium.mixins.json",
+		"cubic_bigint.compat.lithium.mixins.json",
+		"cubic_bigint.compat.iris.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
