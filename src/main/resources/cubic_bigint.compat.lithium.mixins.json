@@ -1,0 +1,19 @@
+{
+	"required": false,
+	"package": "org.cloudandx.cubic_bigint.mixin.compat.lithium",
+	"compatibilityLevel": "JAVA_25",
+	"plugin": "org.cloudandx.cubic_bigint.compat.lithium.LithiumCompatMixinPlugin",
+	"mixins": [
+		"BlockHitFactoryMixin",
+		"ChunkAwareBlockCollisionSweeperMixin",
+		"LithiumEntityCollisionsMixin",
+		"LithiumLevelHeightMixin",
+		"PathNodeCacheMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

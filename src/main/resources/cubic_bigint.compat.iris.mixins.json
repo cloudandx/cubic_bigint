@@ -1,0 +1,15 @@
+{
+	"required": false,
+	"package": "org.cloudandx.cubic_bigint.mixin.compat.iris",
+	"compatibilityLevel": "JAVA_25",
+	"plugin": "org.cloudandx.cubic_bigint.compat.iris.IrisCompatMixinPlugin",
+	"client": [
+		"IrisLevelRendererSkyMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

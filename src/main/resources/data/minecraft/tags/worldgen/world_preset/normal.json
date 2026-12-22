@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "cubic_bigint:custom_cubic",
+    "cubic_bigint:flat_cubic"
+  ]
+}
