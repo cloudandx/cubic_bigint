@@ -8,9 +8,9 @@
 		"CloudAndX"
 	],
 	"contact": {
-		"homepage": "https://modrinth.com/mod/cubic-bigint",
-		"sources": "https://github.com/CloudAndX/Cubic-BigInt",
-		"issues": "https://github.com/CloudAndX/Cubic-BigInt/issues"
+		"homepage": "https://modrinth.com/project/cubic-bigint",
+		"sources": "https://github.com/cloudandx/cubic_bigint/",
+		"issues": "https://github.com/cloudandx/cubic_bigint/issues"
 	},
 	"license": "AGPL-3.0-or-later",
 	"icon": "assets/cubic_bigint/icon.png",
